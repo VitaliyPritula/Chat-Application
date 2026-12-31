@@ -58,7 +58,7 @@ export const Header = () => {
             <button
               type="button"
               onClick={() => setIsPopupOpen(true)}
-              className="text-black mr-3 cursor-pointer">
+              className="!bg-transparent !text-black !p-0 mr-3">
               Login
             </button>
             <button
