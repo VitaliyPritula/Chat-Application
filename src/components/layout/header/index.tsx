@@ -42,10 +42,11 @@ export const Header = () => {
                 : "lg2:translate-x-0 translate-x-[120%] lg:opacity-100 opacity-0"
             }`}>
             <nav className="flex flex-wrap lg2:flex-row flex-col gap-x-6">
-              {["Demos", "About", "Blog", "Pages", "Contact"].map((item) => (
+              {["Demos", "About", "Contact"].map((item) => (
                 <a
                   key={item}
-                  href="#"
+                  href={`#${item.toLowerCase()}`}
+                  onClick={() => setIsMenuOpen(false)}
                   className="text-black/70 font-inter font-medium hover:text-black transition-colors duration-300 lg2:mb-0 mb-3">
                   {item}
                 </a>
@@ -54,14 +55,17 @@ export const Header = () => {
           </div>
 
           <div className="lg2:pr-0 md1:pr-15 pr-14 flex items-center header-items">
-            <a href="#" className="text-black mr-3">
+            <button
+              type="button"
+              onClick={() => setIsPopupOpen(true)}
+              className="text-black mr-3 cursor-pointer">
               Login
-            </a>
+            </button>
             <button
               type="button"
               onClick={() => setIsPopupOpen(true)}
               className="btn lg:!text-m !text-s">
-              Gen startde free
+              Get started free
             </button>
           </div>
 

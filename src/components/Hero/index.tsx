@@ -55,7 +55,7 @@ export default function Hero() {
                     ? "opacity-100 translate-y-0"
                     : "opacity-0 translate-y-6"
                 }`}>
-                Start chatting with customers, anywhere anytime with applacation
+                Start chatting with customers, anywhere anytime with application
               </h1>
               <p
                 className={`font-regular text-sm font-inter lg2:max-w-[420px] mb-5 transition-all duration-1000 ease-out ${

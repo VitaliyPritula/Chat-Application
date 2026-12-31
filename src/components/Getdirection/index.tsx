@@ -101,7 +101,7 @@ export default function Features() {
                   {rating.toFixed(1)}k+
                 </span>
                 <span className="leading-5">
-                  Website's <br />
+                  Websites <br />
                   powering
                 </span>
               </motion.div>
