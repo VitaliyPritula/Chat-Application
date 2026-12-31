@@ -1,13 +1,6 @@
 import { useEffect } from "react";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import {
-  FaFacebookF,
-  FaGoogle,
-  FaWhatsapp,
-  FaShoppingCart,
-  FaRegUser,
-} from "react-icons/fa";
 
 export default function Footer() {
   const controls = useAnimation();
@@ -28,15 +21,7 @@ export default function Footer() {
     }),
   };
 
-  const navLinks = ["Demos", "About", "Blog", "Pages", "Contact"];
-
-  const socials = [
-    { icon: <FaGoogle />, url: "https://www.google.com" },
-    { icon: <FaShoppingCart />, url: "https://www.example-shop.com" },
-    { icon: <FaFacebookF />, url: "https://www.facebook.com" },
-    { icon: <FaWhatsapp />, url: "https://wa.me/1234567890" },
-    { icon: <FaRegUser />, url: "https://www.example.com/profile" },
-  ];
+  const navLinks = ["Demos", "About", "Contact"];
 
   return (
     <footer ref={ref} className="bg-white border-t border-gray-200 py-6 px-4">
@@ -63,7 +48,7 @@ export default function Footer() {
             {navLinks.map((link, i) => (
               <motion.a
                 key={link}
-                href="#"
+                href={`#${link.toLowerCase()}`}
                 custom={i}
                 variants={fadeUp}
                 initial="hidden"
@@ -75,24 +60,6 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* Social Icons with Links */}
-          <div className="flex gap-3 text-lg text-gray-700">
-            {socials.map(({ icon, url }, i) => (
-              <motion.a
-                key={i}
-                href={url}
-                target="_blank"
-                rel="noopener noreferrer"
-                custom={i}
-                variants={fadeUp}
-                initial="hidden"
-                animate={controls}
-                className="hover:text-black transition-colors"
-              >
-                {icon}
-              </motion.a>
-            ))}
-          </div>
         </motion.div>
 
         {/* Bottom row */}
@@ -104,14 +71,6 @@ export default function Footer() {
           className="mt-6 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 gap-2"
         >
           <p>Copyright 2021, all rights reserved</p>
-          <div className="flex gap-4">
-            <a href="#" className="hover:text-black">
-              Privacy policy
-            </a>
-            <a href="#" className="hover:text-black">
-              Terms & conditions
-            </a>
-          </div>
         </motion.div>
       </div>
     </footer>

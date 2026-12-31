@@ -16,12 +16,18 @@ function App() {
         <Header />
         <main className="flex-auto pt-[104px]">
           <Hero />
-          <Features />
-          <Meet />
+          <div id="about" className="scroll-mt-[104px]">
+            <Features />
+          </div>
+          <div id="demos" className="scroll-mt-[104px]">
+            <Meet />
+          </div>
           <Startdirection />
           <Getdirection />
           <Whatcustumer />
-          <Ready />
+          <div id="contact" className="scroll-mt-[104px]">
+            <Ready />
+          </div>
         </main>
         <Footer />
       </div>
